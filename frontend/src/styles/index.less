@@ -1,0 +1,286 @@
+// 自定义 css
+a {
+  color: #1890ff;
+}
+
+/* ===================== 统一弹窗样式（知乎风：简洁白底 / 圆角 / 轻阴影 / 标题分隔） ===================== */
+/* 垂直居中：消除底部过大留白；内容过高时仍可滚动 */
+.ant-modal-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ant-modal:not(.ant-modal-confirm) {
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.14);
+  /* 统一加宽：最小宽度 720px，各页面 width 更大时以页面为准；不超过视口 */
+  min-width: 720px;
+  max-width: 94vw;
+  /* 关键：限制最大高度，内容多时由 body 内部滚动，顶部始终留 24px，不再顶出视口 */
+  max-height: calc(100vh - 48px);
+  top: 0;
+  margin: 24px auto;
+  display: flex;
+  flex-direction: column;
+}
+.ant-modal-confirm {
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.ant-modal-content {
+  border-radius: 12px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.ant-modal-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #f0f2f5;
+  border-radius: 12px 12px 0 0;
+  flex: none;
+}
+.ant-modal-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+.ant-modal-body {
+  padding: 24px;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.6;
+  /* 内容超出时在此内部滚动，保证弹窗顶部/底部不被顶出视口 */
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+.ant-modal-footer {
+  padding: 14px 24px;
+  border-top: 1px solid #f0f2f5;
+  flex: none;
+}
+.ant-modal-close {
+  color: #999;
+  transition: color 0.2s;
+  &:hover {
+    color: #1a1a1a;
+  }
+}
+.ant-modal-footer .ant-btn {
+  border-radius: 6px;
+  height: 34px;
+  padding: 0 18px;
+}
+.ant-modal-footer .ant-btn-primary {
+  background: #1772f6;
+  border-color: #1772f6;
+  box-shadow: none;
+  &:hover {
+    background: #0f63e0;
+    border-color: #0f63e0;
+  }
+}
+
+
+/* 匹配度 tooltip：白底加宽，浮层挂在 body 下故在此全局定义 */
+.match-tooltip.ant-tooltip {
+  max-width: none;
+
+  .ant-tooltip-inner {
+    width: 520px !important;
+    max-width: 90vw !important;
+    padding: 12px 16px;
+    background: #fff;
+    color: #152844;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  }
+
+  .ant-tooltip-arrow-content {
+    background: #fff;
+  }
+}
+
+.match-tip-content {
+  text-align: left;
+  line-height: 1.7;
+
+  .match-tip-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eef1f6;
+    color: #152844;
+    font-size: 14px;
+  }
+
+  .match-tip-body {
+    font-size: 13px;
+    color: #4d4d4d;
+
+    .match-tip-line {
+      margin-bottom: 6px;
+      line-height: 1.7;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    .match-tip-label {
+      color: #152844;
+      font-weight: 700;
+      margin-right: 2px;
+    }
+}
+}
+
+/* 设置中心右侧内容区 + 独立业务页面内容区：统一卡片、表单与列表样式 */
+    .user .user-content .user-content-right,
+    .account-page-body {
+    /* 内容主卡片：与岗位详情页 .job-header / .block-card 一致 */
+    .content-list {
+      background: #fff;
+      border-radius: 10px;
+      padding: 24px 28px 28px;
+      box-shadow: 0 2px 12px rgba(20, 40, 80, 0.05);
+      min-height: 420px;
+    }
+
+
+    /* 页面标题：蓝色竖条 + 深蓝文字 */
+    .content-list .list-title {
+      color: #152844;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 26px;
+      height: auto;
+      margin: 0 0 20px;
+      padding-left: 12px;
+      border-left: 3px solid #4684e2;
+      border-bottom: 0;
+    }
+
+    /* 表单：标签、输入框、保存按钮 */
+    .content-list .label {
+      color: #152844;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .content-list .input-dom,
+    .content-list textarea.intro {
+      background: #fff;
+      border: 1px solid #dfe6f0;
+      border-radius: 6px;
+      box-sizing: border-box;
+      color: #152844;
+      outline: none;
+      transition: all 0.2s;
+
+      &:hover {
+        border-color: #a9c6f5;
+      }
+      &:focus {
+        border-color: #4684e2;
+        box-shadow: 0 0 0 3px rgba(70, 132, 226, 0.12);
+      }
+    }
+
+    .content-list .tip {
+      color: #999;
+    }
+
+    .content-list .save {
+      background: #4684e2;
+      border: 1px solid #4684e2;
+      border-radius: 6px;
+      height: 40px;
+      line-height: 38px;
+      min-width: 96px;
+      width: auto;
+      box-sizing: border-box;
+      padding: 0 28px;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.2s;
+
+      &:hover {
+        background: #3a72c9;
+        border-color: #3a72c9;
+      }
+    }
+
+    /* 各类列表卡片：白底 + 圆角 + 柔和阴影，hover 提亮（不改宽高） */
+    .content-list .sub-li,
+    .content-list .order-item-view,
+    .content-list .conv-item,
+    .content-list .follow-item-view {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(20, 40, 80, 0.06);
+      transition: all 0.2s;
+    }
+
+    .content-list .sub-li:hover,
+    .content-list .order-item-view:hover,
+    .content-list .conv-item:hover,
+    .content-list .follow-item-view:hover {
+      background: #f7faff;
+      box-shadow: 0 4px 16px rgba(70, 132, 226, 0.14);
+    }
+
+    .content-list .empty-tip {
+      color: #999;
+    }
+
+    /* Ant Design 组件主色统一 */
+    .ant-btn-primary {
+      background: #4684e2;
+      border-color: #4684e2;
+      border-radius: 6px;
+    }
+    .ant-btn-primary:not(:disabled):hover {
+      background: #3a72c9;
+      border-color: #3a72c9;
+    }
+    .ant-table-thead > tr > th {
+      background: #f7faff;
+      color: #152844;
+      font-weight: 600;
+      border-bottom: 1px solid #eef0f3;
+    }
+    .ant-table-tbody > tr:hover > td {
+      background: #f7faff;
+    }
+    .ant-pagination-item-active {
+      border-color: #4684e2;
+
+      a {
+        color: #4684e2;
+      }
+    }
+    .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+      color: #4684e2;
+    }
+    .ant-tabs-ink-bar {
+      background: #4684e2;
+    }
+    .ant-table a,
+    .ant-btn-link {
+      color: #4684e2;
+    }
+    }
+
+/* 设置中心：消除内层双层白卡（独立业务页面保留自身内层卡片） */
+.user .user-content .user-content-right .content-list .list-content,
+.user .user-content .user-content-right .content-list .page-view {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
+}

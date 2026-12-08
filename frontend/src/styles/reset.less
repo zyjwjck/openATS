@@ -1,0 +1,39 @@
+// 浏览器默认样式重置：统一盒模型、去除内外边距与表单默认轮廓
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+a {
+  &,
+  &:hover,
+  &:link,
+  &:visited,
+  &:active {
+    text-decoration: none;
+  }
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+input,
+textarea {
+  outline: none;
+  border: none;
+  resize: none;
+}
+
+body {
+  font-size: 14px;
+  font-weight: 400;
+}

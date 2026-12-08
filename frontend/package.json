@@ -1,0 +1,67 @@
+{
+  "name": "openATS",
+  "version": "0.1.2",
+  "private": true,
+  "description": "基于 Vue3 与 Vite 的招聘求职前端门户",
+  "homepage": "https://github.com/zyjwjck/openATS#readme",
+  "bugs": {
+    "url": "https://github.com/zyjwjck/openATS/issues"
+  },
+  "keywords": ["ats", "vue3", "vite", "recruitment", "resume", "jd-search"],
+  "license": "MIT",
+  "author": "zyjwjck",
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "sideEffects": ["*.less", "*.css"],
+  "scripts": {
+    "dev": "vite --mode development",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev:log": "node tooling/run-with-log.mjs npm run dev",
+    "build:log": "node tooling/run-with-log.mjs npm run build"
+  },
+  "dependencies": {
+    "ant-design-vue": "^3.2.20",
+    "@ant-design/icons-vue": "^6.1.0",
+    "vue": "^3.2.45",
+    "vue-router": "^4.1.6",
+    "pinia": "^2.0.28",
+    "pinia-plugin-persistedstate": "^3.0.2",
+    "@vueuse/core": "^9.10.0",
+    "@vueuse/components": "^9.10.0",
+    "axios": "^1.2.2",
+    "qs": "^6.11.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "@vitejs/plugin-vue-jsx": "^4.2.0",
+    "typescript": "4.9.4",
+    "less": "^4.1.3",
+    "less-loader": "^11.1.0",
+    "postcss": "^8.4.21",
+    "postcss-html": "^1.5.0",
+    "postcss-less": "^6.0.0",
+    "autoprefixer": "^10.4.13",
+    "unplugin-auto-import": "^0.19.0",
+    "unplugin-vue-components": "^0.27.5",
+    "rollup-plugin-visualizer": "^5.14.0",
+    "vite-plugin-compression": "^0.5.1",
+    "vite-plugin-progress": "^0.0.7",
+    "vite-plugin-restart": "^0.4.2",
+    "eslint": "8.22.0",
+    "@typescript-eslint/eslint-plugin": "^5.48.0",
+    "@typescript-eslint/parser": "^5.48.0",
+    "eslint-config-prettier": "^8.6.0",
+    "eslint-define-config": "^1.13.0",
+    "eslint-plugin-prettier": "^4.2.1",
+    "eslint-plugin-vue": "^9.8.0",
+    "prettier": "^2.8.3",
+    "stylelint": "^14.16.1",
+    "stylelint-config-standard": "^29.0.0",
+    "stylelint-order": "^6.0.1",
+    "@types/qs": "^6.9.7"
+  }
+}

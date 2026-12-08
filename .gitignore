@@ -1,0 +1,46 @@
+# ========== 后端（Django） ==========
+/backend/.idea/
+/backend/.DS_Store
+__pycache__/
+/backend/data/db.sqlite3
+/backend/data/upload/
+
+# ========== 前端（Vue / Vite） ==========
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+/frontend/.vite-cache/
+/frontend/.eslintcache
+/frontend/.env.local
+/frontend/.env.*.local
+/frontend/.local/
+/frontend/.history/
+/frontend/.idea/
+/frontend/.vscode/
+
+# 编辑器临时文件（前端目录内）
+/frontend/*.suo
+/frontend/*.ntvs*
+/frontend/*.njsproj
+/frontend/*.sln
+/frontend/*.sw?
+
+# ========== 通用忽略项 ==========
+*.log
+.DS_Store
+.idea/
+venv/
+log/
+.playwright-cli/
+frontend/dist_verify/
+
+# ========== 备份与临时文件 ==========
+/_backup_before_ats_rename/
+/_backup_before_folder_rename/
+/_backup_before_frontend_refactor/
+提示词.txt
+指令.txt
+openspec
+report.html
+intro-check.yaml
+frontend/types/generated/

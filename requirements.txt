@@ -1,0 +1,11 @@
+python-dotenv
+Django>=5.2
+djangorestframework>=3.13
+django-cors-headers>=3.13
+Pillow>=9.5
+psutil>=5.9
+langgraph
+langchain-core
+langchain-openai
+langchain-anthropic
+langgraph-checkpoint-sqlite
