@@ -5,6 +5,7 @@
 [![语言切换](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87%20%F0%9F%87%A8%F0%9F%87%B3-blueviolet.svg)](#语言切换) [English](README_en.md)
 
 ![Version](https://img.shields.io/badge/version-0.01-green.svg)
+![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)
 ![AI Recruitment](https://img.shields.io/badge/AI-recruitment-blueviolet.svg)
 ![Stack](https://img.shields.io/badge/stack-Django%20%2B%20Vue%203-blue.svg)
 ![Database](https://img.shields.io/badge/database-SQLite-green.svg)
